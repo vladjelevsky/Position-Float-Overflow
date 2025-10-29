@@ -1,0 +1,116 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  color: #0056b3;
+  margin-bottom: 15px;
+}
+
+
+.block {
+  background: #cce5ff;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.inline {
+  color: red;
+  font-weight: bold;
+}
+
+
+.display-block {
+  display: block;
+  background: #ffd6a5;
+  margin: 10px 0;
+}
+
+.display-inline {
+  display: inline;
+  background: #caffbf;
+  padding: 5px;
+}
+
+.display-flex {
+  display: flex;
+  gap: 10px;
+  background: #9bf6ff;
+  padding: 10px;
+}
+
+.box-example {
+  width: 200px;
+  padding: 20px;
+  border: 5px solid #333;
+  box-sizing: border-box;
+  background: #ffadad;
+}
+
+
+.float-left {
+  float: left;
+  width: 45%;
+  background: #d0f4de;
+  padding: 10px;
+}
+.float-right {
+  float: right;
+  width: 45%;
+  background: #f0efeb;
+  padding: 10px;
+}
+.clear-both {
+  clear: both;
+  background: #ffcad4;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+
+.overflow-box {
+  width: 250px;
+  height: 100px;
+  border: 2px solid #000;
+  overflow: auto;
+  padding: 10px;
+  background: #e0bbff;
+}
+
+
+.static {
+  background: #a0c4ff;
+  padding: 10px;
+  position: static;
+}
+
+.relative {
+  background: #bdb2ff;
+  padding: 10px;
+  position: relative;
+  left: 20px;
+}
+
+.absolute {
+  background: #ffc6ff;
+  padding: 10px;
+  position: absolute;
+  top: 150px;
+  left: 50px;
+}
+
+.fixed {
+  background: #ffadad;
+  padding: 10px;
+  position: fixed;
+  top: 10px;
+  right: 10px;
+}
+
+.sticky {
+  background: #caffbf;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+}
